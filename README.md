@@ -1,0 +1,1 @@
+# IS-32_IndividualProject_Kyrychenko
